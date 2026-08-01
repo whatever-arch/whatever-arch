@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on myself<br>👯 I’m looking to collaborate on my brain<br>🤝 I’m looking for help with my instructor<br>🌱 I’m currently learning Javascipt<br>💬 Ask me about Nothing<br>⚡ Fun fact: 60 + 7 = 67
+🔭 I’m currently working on myself<br>👯 I’m looking to collaborate on my brain<br>🤝 I’m looking for help with my back<br>🌱 I’m currently learning Javascipt<br>💬 Ask me about Nothing<br>⚡ Fun fact: 60 + 7 = 67
 
 
 ## 🌐 Socials:
